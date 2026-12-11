@@ -1,12 +1,12 @@
 # Progress
 
-Updated: 2026-09-17
+Updated: 2026-11-02
 
 ## Current project state
 
-The project is in **V4 full repair and V7 refinement**. The repository has been consolidated around the authoritative V4 capture and current V4 reconstruction lineage. Superseded pre-V4 raw images, preprocessing products, analysis/checkpoint trees, legacy pipeline code/tests, and obsolete implementation documents have been removed and must not be restored.
+The course is completed and the project is **closed**, with the verified V139 release and professor submission retained. Reconstruction, V7 refinement, and exports are inactive unless the user explicitly requests new technical work. See the [2026-11-02 closure record](../closure-summary.md) for the retained deliverables and verification boundary.
 
-The verified V4 baseline remains preserved as rollback/evidence while the active V7 scan-preserving repair is evaluated. The current raw and processed image sets are intended Git LFS publication content.
+The final V139 master, canonical Blender/GLB, submission, formatted reports, final QA, selected reconstruction evidence, and source/processed image sets remain preserved. The entries below record historical development and do not authorize replaying completed repair work.
 
 ## Completed investigation and planning
 

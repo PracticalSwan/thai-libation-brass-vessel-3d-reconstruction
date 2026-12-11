@@ -4,6 +4,8 @@ CSX4213 Computer Vision project for reconstructing a real Thai brass libation ve
 
 The project implements a complete image-to-3D computer vision workflow: controlled acquisition, object segmentation, learned local feature extraction and matching, sparse structure-from-motion, dense multi-view stereo, Poisson surface reconstruction, and scan-preserving 3D asset preparation.
 
+**Status: course completed; project closed on 2026-11-02.** The verified V139 course deliverable, professor submission, source photographs, and selected reconstruction evidence are retained. See the [project closeout](docs/closure-summary.md) for the retained deliverables and integrity check.
+
 ## Project overview
 
 The goal is to reconstruct the vessel from real captured images rather than manually model its shape. Geometry is derived from the coated/marked capture set, while a separate uncoated image set is used for brass appearance information. Blender is used only for technical mesh preparation, UV generation, baking, material setup, validation, and export; it is not used to invent missing vessel geometry.

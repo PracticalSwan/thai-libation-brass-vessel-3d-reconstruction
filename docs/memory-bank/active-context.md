@@ -1,14 +1,14 @@
 # Active Context
 
-Updated: 2026-09-17
+Updated: 2026-11-02
 
 ## Current focus
 
-**V4 full reconstruction repair is the only active direction.** The repository now contains only the authoritative V4 capture lineage and current V4 reconstruction/repair assets. Superseded pre-V4 image datasets, processing outputs, code, tests, checkpoints, and implementation documents have been removed from the active project.
+**Course completed; project closed.** V139 is the completed canonical release. Preserve the final submission, reports, source/processed photographs, selected sparse/dense/Poisson lineage, authoring master, and final QA. Reconstruction, repair, material authoring, and export work are inactive unless the user explicitly reopens them.
 
-The active goal is:
+Current maintenance boundary:
 
-> Complete V4 end-to-end now with the strongest defensible full computer-vision result realistically recoverable from the captured evidence. Use bounded repair/escalation ladders, keep strict research-grade gate failures honest, and stop indefinite candidate churn once a best-defensible image-derived sparse/dense/Poisson artifact can be frozen. Continue through fresh compatible dense reconstruction, Poisson, scan-preserving Blender/LOD0/UV/material work, final `.blend`/GLB, fresh GLB re-import, tests, hashes, docs, and focused publication. Never fabricate missing anatomy or convert a failed gate into a false pass.
+> Preserve the finished release and its measured limitations. The [2026-11-02 closure record](../closure-summary.md) summarizes retained deliverables and the submission integrity check. Older repair goals and paths below are technical history, not instructions to resume computation.
 
 ## Completion-first best-result policy
 
@@ -21,7 +21,7 @@ docs/superpowers/specs/2026-09-14-v4-full-repair-design.md
 docs/superpowers/plans/2026-09-14-v4-full-repair.md
 ```
 
-Older superseded implementation documents have been removed; the two V4 full-repair documents above are the canonical technical references for current execution.
+Older superseded implementation documents have been removed; the two V4 full-repair documents above are retained as the canonical historical technical references. Their old execution targets do not reopen the closed project.
 
 ## Historical V4 baseline — preserve, do not blindly reuse
 
