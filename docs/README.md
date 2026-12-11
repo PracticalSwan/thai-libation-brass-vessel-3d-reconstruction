@@ -2,15 +2,15 @@
 
 This directory contains the retained technical documentation for the completed Thai Libation Brass Vessel 3D Reconstruction project. The course project was closed on 2026-11-02; further reconstruction or export work requires a new explicit scope.
 
-## Current project documentation
+## Final deliverables and references
 
 - **[Project closeout](closure-summary.md)** — retained deliverables and submission integrity verification.
 - **[Project Report](PROJECT_REPORT.md)** — dataset, computer vision pipeline, reconstruction outputs, asset preparation, validation, and reproducibility.
 - **`Thai_Libation_Brass_Vessel_Final_Report.docx`** and **`Thai_Libation_Brass_Vessel_Final_Report.pdf`** — final formatted paper/report deliverables.
 - **[Repository README](../README.md)** — concise project overview, pipeline summary, important artifacts, and repository map.
 - **`../submission/`** — professor-facing final 3D handoff: verified GLB, verified PLY, final model images, README, and checksums.
-- **[Active Context](memory-bank/active-context.md)** — newest verified technical state and continuation context.
-- **[Progress Log](memory-bank/progress.md)** — current V4/V7 engineering progress and verification milestones.
+- **[Active Context](memory-bank/active-context.md)** — historical reconstruction context and closeout notes.
+- **[Progress Log](memory-bank/progress.md)** — historical V4/V7 engineering and verification milestones.
 - **[V4 Full Repair Design](superpowers/specs/2026-09-14-v4-full-repair-design.md)** — historical reconstruction/repair architecture and evidence boundaries.
 - **[V4 Full Repair Plan](superpowers/plans/2026-09-14-v4-full-repair.md)** — historical implementation and verification plan; completed work must not be replayed automatically.
 - **[V4 Full Repair Handoff](handoffs/2026-09-14-v4-full-repair-codex.md)** — retained V4 execution handoff.
